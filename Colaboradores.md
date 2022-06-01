@@ -14,5 +14,5 @@
 * Lucas Matheus Freitas Nunes, lucas.nunes@mt.estudante.senai.br;
 * Luiz Felipe Oliveira da Costa, luiz.c@mt.estudante.senai.br;
 * Matheus Kauan Nunes de Arruda, mathues.arruda@mt.estudante.senai.br;
-* Pablo Diego Demuner Costa, pablo.demuner@mt.estudante.senai.br;
+* Pablo Diego Demuner Costa, pablo@mt.estudante.senai.br;
 * Pedro Lucas Santa Rosa e Silva, pedro.l.silva@mt.estudante.senai.br;
